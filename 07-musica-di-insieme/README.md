@@ -52,7 +52,7 @@
 
 - [BLAME IT ON THE BOOGIE - The Jacksons](pdf/blame-it-on-the-boogie-the-jacksons.pdf)
 - [I WISH - Stevie Wonder](pdf/i-wish-stevie-wonder.pdf)
-- [IN ALTO MARE - Loredana Berté](pdf/in-alto-mare-loredana-berté.pdf)
+- [IN ALTO MARE - Loredana Berté](pdf/in-alto-mare-loredana-berte.pdf)
 - [UPTOWN FUNK - Mark Ronson feat. Bruno Mars](pdf/uptown-funk-mark-ronson-feat-bruno-mars.pdf)
 - [ERASE/REWIND - The Cardigans](pdf/erase-rewind-the-cardigans.pdf)
 - [HOW TO SAVE A LIFE - The Fray](pdf/how-to-save-a-life-the-fray.pdf)
