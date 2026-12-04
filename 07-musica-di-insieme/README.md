@@ -15,12 +15,12 @@
 
 # Domenica 25 Ottobre 2026
 
-- **LORENZO E DARIO:** [SCRIVILE SCEMO - Pinguini Tattici Nucleari](pdf/scrivile-scemo-pinguini-tattici-nucleari.pdf)
-- **AURELIA E TAMIRI:** [UNA DIREZIONE GIUSTA - thasup - Neffa - Youngest Moonstar](pdf/una-direzione-giusta-thasup-neffa-youngest-moonstar.pdf)
-- **SIRIA E ANASTASIIA:** [LA NOIA - Angelina Mango](pdf/la-noia-angelina-mango.pdf)
-- **NAOTO:** [SI AH - Frah Quintale](pdf/si-ah-frah-quintale.pdf)
-- **ANITA:** [TI AMO MA NON LO SO DIRE - Noemi](pdf/ti-amo-ma-non-lo-so-dire-noemi.pdf)
-- **ELENA E SOFIA:** [PAZZA MUSICA - Marco Mengoni & Elodie](pdf/pazza-musica-marco-mengoni-e-elodie.pdf)
+- [SCRIVILE SCEMO - Pinguini Tattici Nucleari](pdf/scrivile-scemo-pinguini-tattici-nucleari.pdf)
+- [UNA DIREZIONE GIUSTA - thasup - Neffa - Youngest Moonstar](pdf/una-direzione-giusta-thasup-neffa-youngest-moonstar.pdf)
+- [LA NOIA - Angelina Mango](pdf/la-noia-angelina-mango.pdf)
+- [SI AH - Frah Quintale](pdf/si-ah-frah-quintale.pdf)
+- [TI AMO MA NON LO SO DIRE - Noemi](pdf/ti-amo-ma-non-lo-so-dire-noemi.pdf)
+- [PAZZA MUSICA - Marco Mengoni & Elodie](pdf/pazza-musica-marco-mengoni-e-elodie.pdf)
 - [KOZMIC BLUES - Janis Joplin](pdf/kozmic-blues-janis-joplin.pdf)
 - [YER BLUES - The Beatles](pdf/yer-blues-the-beatles.pdf)
 - [TENNESSEE WHISKY - Chris Stapleton](pdf/tennessee-whisky-chris-stapleton.pdf)
@@ -32,12 +32,12 @@
 
 # Domenica 22 Novembre 2026
 
-- **NAOTO:** [LOSING MY RELIGION - R.E.M.](pdf/losing-my-religion-rem.pdf)
-- **LORENZO E TAMIRI:** [NEW SHOES - Paolo Nutini](pdf/new-shoes-paolo-nutini.pdf)
-- **ANITA E ANASTASIIA:** [ONE - U2](pdf/one-u2.pdf)
-- **ELENA:** [KISS ME - Sixpence None the Richer](pdf/kiss-me-sixpence-none-the-richer.pdf)
-- **SOFIA E AURELIA:** [DON'T LOOK BACK IN ANGER - Oasis](pdf/dont-look-back-in-anger-oasis.pdf)
-- **SIRIA E DARIO:** [EVERYBODY'S CHANGING - Keane](pdf/everybodys-changing-keane.pdf)
+- [LOSING MY RELIGION - R.E.M.](pdf/losing-my-religion-rem.pdf)
+- [NEW SHOES - Paolo Nutini](pdf/new-shoes-paolo-nutini.pdf)
+- [ONE - U2](pdf/one-u2.pdf)
+- [KISS ME - Sixpence None the Richer](pdf/kiss-me-sixpence-none-the-richer.pdf)
+- [DON'T LOOK BACK IN ANGER - Oasis](pdf/dont-look-back-in-anger-oasis.pdf)
+- [EVERYBODY'S CHANGING - Keane](pdf/everybodys-changing-keane.pdf)
 - [A CHANGE IS GONNA COME - Aretha Franklin](pdf/a-change-is-gonna-come-aretha-franklin.pdf)
 - [I HEARD IT THROUGH THE GRAPEVINE - Marvin Gaye](pdf/i-heard-it-through-the-grapevine-marvin-gaye.pdf)
 - [IT'S A MAN'S MAN'S MAN'S WORLD - James Brown](pdf/its-a-mans-mans-mans-world-james-brown.pdf)
@@ -50,6 +50,10 @@
   
 # Domenica 12 Dicembre 2026
 
+- [BLAME IT ON THE BOOGIE - The Jacksons](pdf/blame-it-on-the-boogie-the-jacksons.pdf)
+- [I WISH - Stevie Wonder](pdf/i-wish-stevie-wonder.pdf)
+- [IN ALTO MARE - Loredana Berté](pdf/in-alto-mare-loredana-berté.pdf)
+- [UPTOWN FUNK - Mark Ronson feat. Bruno Mars](pdf/uptown-funk-mark-ronson-feat-bruno-mars.pdf)
 - [ERASE/REWIND - The Cardigans](pdf/erase-rewind-the-cardigans.pdf)
 - [HOW TO SAVE A LIFE - The Fray](pdf/how-to-save-a-life-the-fray.pdf)
 - [OTHER SIDE OF THE WORLD - KT Tunstall](pdf/other-side-of-the-world-kt-tunstall.pdf)
