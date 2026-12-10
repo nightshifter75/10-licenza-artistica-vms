@@ -48,7 +48,7 @@
 - [MORIRÒ DA RE - Måneskin](pdf/moriro-da-re-maneskin.pdf)
 - [WHEN LOVE TAKES OVER - David Guetta - Kelly Rowland](pdf/when-love-takes-over-david-guetta-kelly-rowland.pdf)
   
-# Domenica 12 Dicembre 2026
+# Domenica 13 Dicembre 2026
 
 - [BLAME IT ON THE BOOGIE - The Jacksons](pdf/blame-it-on-the-boogie-the-jacksons.pdf)
 - [I WISH - Stevie Wonder](pdf/i-wish-stevie-wonder.pdf)
