@@ -31,6 +31,7 @@
 - [RUSSIAN ROULETTE - Rihanna](pdf/russian-roulette-rihanna.pdf)
 
 # Domenica 22 Novembre 2026
+**[Playlist iReal Pro](irb/nov-2026-html)**
 
 - [LOSING MY RELIGION - R.E.M.](pdf/losing-my-religion-rem.pdf)
 - [NEW SHOES - Paolo Nutini](pdf/new-shoes-paolo-nutini.pdf)
@@ -49,6 +50,7 @@
 - [WHEN LOVE TAKES OVER - David Guetta - Kelly Rowland](pdf/when-love-takes-over-david-guetta-kelly-rowland.pdf)
   
 # Domenica 13 Dicembre 2026
+**[Playlist iReal Pro](irb/dic-2026-html)**
 
 - [BLAME IT ON THE BOOGIE - The Jacksons](pdf/blame-it-on-the-boogie-the-jacksons.pdf)
 - [I WISH - Stevie Wonder](pdf/i-wish-stevie-wonder.pdf)
