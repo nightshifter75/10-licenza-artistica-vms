@@ -100,7 +100,7 @@ Durante tutto il percorso triennale saranno oggetto di valutazione:
 | **Maggio** | 22 / 23 Maggio 2027 |
 | **Giugno** | 19 / 20 Giugno 2027 |
 
-### 📖 Bibliograifa di Riferimento
+### 📖 Bibliografia di Riferimento
 * Modern Piano di Gabriele Bernardi - edizioni Rugginenti - ISBN 978-88-76656-61-3
 * Ear Training di Andrea Leprotti - edizioni Rugginenti - ISBN 978-88-76656-59-0
 * Analisi degli Stili Musicali Moderni di Andrea Leprotti - edizioni Rugginenti - ISBN 978-88-76656-81-1
