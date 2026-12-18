@@ -61,3 +61,9 @@
 - [OTHER SIDE OF THE WORLD - KT Tunstall](pdf/other-side-of-the-world-kt-tunstall.pdf)
 - [PHOTOGRAPH - Ed Sheeran](pdf/photograph-ed-sheeran.pdf)
 - [SUPREME - Robbie Williams](pdf/supreme-robbie-williams.pdf)
+
+# Domenica 17 Gennaio 2027
+
+- [ANY MAN OF MINE - Shania Twain](pdf/any-man-of-mine-shania-twain.pdf)
+- [TAKE ME HOME COUNTRY ROADS - John Denver](pdf/take-me-home-country-roads-john-denver.pdf)
+- [TWENTY ONE - Eagles](pdf/twenty-one-eagles.pdf)
