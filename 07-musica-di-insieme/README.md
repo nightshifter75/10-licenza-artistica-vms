@@ -1,6 +1,6 @@
-# Brani assegnati per Musica d'Insieme [🥚](img/musica-di-insieme-originale.jpg)
+# Brani assegnati per Musica d'Insieme
 
-![Musica d'Insieme](img/musica-di-insieme.jpg)
+[![Musica d'Insieme](img/musica-di-insieme.jpg)](img/musica-di-insieme-originale.jpg)
 
 # Domenica 13 Settembre 2026 
 
