@@ -1,4 +1,4 @@
-# Brani assegnati per Musica d'Insieme
+# Brani assegnati per Musica d'Insieme [🥚](img/musica-di-insieme-originale.jpg)
 
 ![Musica d'Insieme](img/musica-di-insieme.jpg)
 
