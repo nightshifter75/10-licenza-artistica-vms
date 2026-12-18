@@ -78,12 +78,13 @@ Durante tutto il percorso triennale saranno oggetto di valutazione:
 * **Interpretazione con Paolo Cresta:** 2
 * **Storia del Pop con Davide Papasidero:** 1
 * **Armonia con Andrea Leprotti:** 2
-* **Basso Elettrico con Andrea Leprotti:** 3
 * **Teoria Musicale con Alessandro Da Ros:** 2
 * **Stile con Andrea Leprotti:** 1
 * **Groove con Fabio Pollastri:** 1
-* **Musica d'insieme:** 6
+* **Basso Elettrico con Andrea Leprotti:** 3
 * **Pianoforte con Enrico Marchetti:** 1
+* **Musica d'insieme:** 2
+* **Coro con Alessandro Da Ros:** 2
 * **Inglese con Sabrina Putzu:** 1
 
 ### 🗓️ Calendario Incontri Primo Anno Accademico 2026/2027
